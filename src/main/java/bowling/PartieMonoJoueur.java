@@ -23,6 +23,12 @@ public class PartieMonoJoueur {
         }
         premierTour = tourCourant;
     }
+    public Tour getTourCourant() {
+        return tourCourant;
+    }
+    public int getBouleCourante() {
+        return tourCourant.getBoulesLancees() + 1;
+    }
 
     /**
      * Cette méthode doit être appelée à chaque lancer de boule
